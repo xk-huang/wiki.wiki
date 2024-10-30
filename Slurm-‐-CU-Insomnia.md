@@ -205,7 +205,7 @@ module load cuda
 
 #### Apptainer
 
-Also see [[240821- Computation Resrouce - UF]]
+No `apptainer` on GPU nodes.
 
 
 ### Storage
