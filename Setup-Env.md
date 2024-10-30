@@ -134,7 +134,9 @@ Connect the server like `ssh my_super_fast_server_1`.
 
 ### Jump Host
 
-When your are out of the network. You can try jump host to forward your connection.
+(If the remote server can be accessed via internet, skip this section.)
+
+When your remote servers are out of the network, you can try to jump host to forward your connection.
 
 The only difference is that we edit the `Host` and add a new jump host:
 
@@ -186,10 +188,12 @@ eval "$(ssh-agent -s)" > /dev/null 2>&1 && ssh-add ~/.ssh/YOUR_SSH_PRIVATE_KEY >
 ## Where to Put My Code and Data
 
 Usually, your default path is `/home/$USERNAME`.
-However, system disk can be jammed.
+However, the system disk can be jammed easily if you store all in home.
 We can save the data and code in other places like `/mnt/disk_1` (it depends on the path where the disk is mounted).
 Use `df -h` to check the path and save your code and data accordingly.
 
 DO NOT INSTALL `conda`/`miniconda` in home!!!
+
 DO NOT INSTALL `conda`/`miniconda` in home!!!
+
 DO NOT INSTALL `conda`/`miniconda` in home!!!
