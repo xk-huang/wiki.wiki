@@ -59,7 +59,7 @@ After accessing the remote cluster, we need to create our own accounts:
 1. First, run `sudo -i` to enter the root mode.
 
 2. Then, edit the script below, add `PASSWORD` to whatever you like, add `USER_NAME`, and add `SSH_PUB_KEY`.
-    - Note that you can access your **local** ssh key by open the `~/.ssh/id_*.pub` file (Check the end of [Create SSH key](https://github.com/xk-huang/dotfiles/wiki/Set-up-Dev-Env#create-ssh-key)).
+    - Note that you can access your **local** ssh key by open the `~/.ssh/id_*.pub` file (Check the end of [Create SSH key](https://github.com/xk-huang/wiki/wiki/Setup-Env#create-ssh-key)).
     - An example: `PASSWORD=My_eVERY_H@Rd_P@33W0rd`, `USER_NAME=monkey`, `SSH_PUB_KEY='ssh-ed25519 ??? true_monkey@gmail.com'`.
     - Use `useradd ... -d /path/to/my/new/home` to change you home directory to another one.
 
