@@ -7,7 +7,7 @@ It covers most of the content in this wiki.
 
 I use zsh + Oh-my-zsh + Tmux to boost my development experience.
 
-- **WARNING**: I changed the default trigger key binding of tmux from `CTRL+B` to `CTRL+A` like https://hamvocke.com/blog/a-guide-to-customizing-your-tmux-conf/.
+- **WARNING**: I changed the default trigger key binding of tmux from `CTRL+B` to `CTRL+A` like https://hamvocke.com/blog/a-guide-to-customizing-your-tmux-conf/. And I also re-mapped `CTRL` to `Caps Locks`.
 
 You can simply run this command to set it up:
 
@@ -51,6 +51,8 @@ ssh-copy-id -i ~/.ssh/id_ed25519 SOME_REMOTE_SERVER
 
 
 ### Create account on the remote server
+
+(If you already have an account on the server, skip this section.)
 
 After accessing the remote cluster, we need to create our own accounts:
 
