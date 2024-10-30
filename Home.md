@@ -1,4 +1,4 @@
-Welcome to the dotfiles wiki!
+Welcome to my personal wiki!
 
 Table of Contents:
 
