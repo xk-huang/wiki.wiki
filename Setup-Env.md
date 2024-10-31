@@ -17,6 +17,15 @@ bash -c "$(curl -fsSL https://raw.githubusercontent.com/xk-huang/dotfiles/main/s
 
 The file can be accessed here: https://github.com/xk-huang/dotfiles/blob/main/scripts/setup_env.sh.
 
+<details>
+<summary> To update env </summary>
+
+```shell
+bash -c "$(curl -fsSL https://raw.githubusercontent.com/xk-huang/dotfiles/main/scripts/update_env.sh)"
+```
+
+</details>
+
 ## Prepare Account
 
 ### Create SSH key
