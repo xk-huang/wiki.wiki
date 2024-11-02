@@ -15,7 +15,7 @@ sinfo -eO "NodeList:50,CPUs:8,Memory:9,Gres:14,Features:20,NodeAIOT:16"
 
 sinfo -eO "NodeList:50,Partition:10,CPUs:8,Memory:9,Gres:14,Features:20,NodeAIOT:16"
 
-sinfo -eO NodeList:50,Partition:10,CPUs:8,Memory:9,Gres:14,Features:20,NodeAIOT:16 | awk 'NR==1 || (\$0 ~ /gpu/)'
+sinfo -eO NodeList:50,Partition:10,CPUs:8,Memory:9,Gres:14,Features:20,NodeAIOT:16 | awk 'NR==1 || ($0 ~ /gpu/)'
 
 sinfo -eO NodeList:50,Partition:10,CPUs:8,Memory:9,Gres:14,Features:20,NodeAIOT:16 | awk 'NR==1 || ($0 ~ /gpu/ && $0 ~ /5sigma/)'
 ```
