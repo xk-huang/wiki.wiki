@@ -1,6 +1,7 @@
+Use UCSC VPN.
+
 ## SSH config
 
-Use UCSC VPN first.
 
 Add the configuration to `~/.ssh/config`.
 
