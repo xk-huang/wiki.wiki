@@ -67,4 +67,21 @@ wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
 bash Miniconda3-latest-Linux-x86_64.sh -p $INSTALL_CONDA_DIR/miniconda3
 ```
 
+Exit the shell with `exit`, and re-enter.
+
+```
+conda init
+```
+
+## CUDA
+
+CUDA 12.4 has been installed in `/usr/local/cuda`.
+
+Add the paths to your `~/.bashrc`, `~/.zshrc`, etc.:
+```bash
+export PATH=$PATH:/usr/local/cuda/bin
+export LD_LIBRARY_PATH=${LD_LIBRARY_PATH:+$LD_LIBRARY_PATH:}/usr/local/cuda/lib64
+```
+
+
 
