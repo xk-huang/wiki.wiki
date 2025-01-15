@@ -34,10 +34,6 @@ Host ucsc-vlaa-12
 
 Host ucsc-vlaa-01 ucsc-vlaa-03 ucsc-vlaa-04 ucsc-vlaa-05 ucsc-vlaa-06 ucsc-vlaa-07 ucsc-vlaa-08 ucsc-vlaa-09 ucsc-vlaa-10 ucsc-vlaa-11 ucsc-vlaa-12
     User WHOAMI
-    ControlPath ~/.ssh/cm-%r-%h:%p
-    ControlMaster auto
-    ControlPersist 8h
-    ForwardAgent yes
 ```
 
 ## Storage
