@@ -70,11 +70,13 @@ wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
 bash Miniconda3-latest-Linux-x86_64.sh -p $INSTALL_CONDA_DIR/miniconda3
 ```
 
-Exit the shell with `exit`, and re-enter.
+If conda is not initialized.
 
 ```
-conda init
+conda init bash
+# conda init zsh
 ```
+exit the shell with `exit`, and re-enter.
 
 ## CUDA
 
