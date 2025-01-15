@@ -48,14 +48,17 @@ Host ucsc-vlaa-01 ucsc-vlaa-03 ucsc-vlaa-04 ucsc-vlaa-05 ucsc-vlaa-06 ucsc-vlaa-
 /dev/sdf1                         3.5T  3.5T     0 100% /data1
 ```
 
-Do not store any data, models, files, conda, pip packages to your home directory `/home/YOU_NAME`.
+**Do NOT** store any data, models, files, conda, pip packages to your home directory `/home/YOU_NAME`.
+
 Store them in `/data1`, `/data2`, or `data3`.
 
 
 ## Install Conda
 
 You need conda to install pytorch and other packages when using python. 
+
 Suppose you install the conda in `/data1/YOUR_NAME/miniconda3`.
+
 Edit YOUR_NAME to your name!!!!
 
 ```bash
