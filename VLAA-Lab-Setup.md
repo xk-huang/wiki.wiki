@@ -2,7 +2,7 @@
 
 Add the configuration to `~/.ssh/config`.
 
-Edit `User WHOAMI` to your username!
+Edit `User WHOAMI` below to your username!
 
 Then connect to the servers: `ssh ucsc-vlaa-01`.
 
