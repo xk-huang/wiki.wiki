@@ -42,9 +42,10 @@ Host ucsc-vlaa-01 ucsc-vlaa-03 ucsc-vlaa-04 ucsc-vlaa-05 ucsc-vlaa-06 ucsc-vlaa-
 ## Storage
 
 ```
-/dev/nvme1n1p2                    1.9T  1.5T  334G  82% /
-/dev/sdg1                         3.5T  3.1T  403G  89% /data2
-/dev/sdf1                         3.5T  3.5T     0 100% /data1
+/dev/nvme0n1p2  1.8T  1.6T   83G  96% /
+/dev/sdc1       3.5T  3.4T   27G 100% /data3
+/dev/sda1       3.5T  3.1T  337G  91% /data1
+/dev/sdb1       3.5T  3.4T  5.9G 100% /data2
 ```
 
 **Do NOT** store any data, models, files, conda, pip packages to your home directory `/home/YOU_NAME`.
