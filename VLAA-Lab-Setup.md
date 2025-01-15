@@ -1,5 +1,7 @@
 ## SSH config
 
+Use UCSC VPN first.
+
 Add the configuration to `~/.ssh/config`.
 
 Edit `User WHOAMI` below to your username!
