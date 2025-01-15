@@ -53,3 +53,19 @@ Store them in `/data1`, `/data2`, or `data3`.
 
 
 ## Install Conda
+
+You need conda to install pytorch and other packages when using python. 
+Suppose you install the conda in `/data1/YOUR_NAME/miniconda3`.
+Edit YOUR_NAME to your name!!!!
+
+```bash
+INSTALL_CONDA_DIR=/data1/YOUR_NAME/
+
+mkdir -p $INSTALL_CONDA_DIR
+cd $INSTALL_CONDA_DIR
+
+wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
+bash Miniconda3-latest-Linux-x86_64.sh -p $INSTALL_CONDA_DIR/miniconda3
+```
+
+
