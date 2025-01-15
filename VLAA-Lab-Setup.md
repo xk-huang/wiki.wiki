@@ -1,6 +1,10 @@
 ## SSH config
 
-Add the configuration to `~/.ssh/config`:
+Add the configuration to `~/.ssh/config`.
+
+Edit `User WHOAMI` to your username!
+
+Then connect to the servers: `ssh ucsc-vlaa-01`.
 
 ```ssh_config
 host ucsc-vlaa-01
@@ -28,5 +32,24 @@ Host ucsc-vlaa-11
 Host ucsc-vlaa-12
     Hostname vlaa-12.be.ucsc.edu
 
+Host ucsc-vlaa-01 ucsc-vlaa-03 ucsc-vlaa-04 ucsc-vlaa-05 ucsc-vlaa-06 ucsc-vlaa-07 ucsc-vlaa-08 ucsc-vlaa-09 ucsc-vlaa-10 ucsc-vlaa-11 ucsc-vlaa-12
+    User WHOAMI
+    ControlPath ~/.ssh/cm-%r-%h:%p
+    ControlMaster auto
+    ControlPersist 8h
+    ForwardAgent yes
+```
+
+## Storage
 
 ```
+/dev/nvme1n1p2                    1.9T  1.5T  334G  82% /
+/dev/sdg1                         3.5T  3.1T  403G  89% /data2
+/dev/sdf1                         3.5T  3.5T     0 100% /data1
+```
+
+Do not store any data, models, files, conda, pip packages to your home directory `/home/YOU_NAME`.
+Store them in `/data1`, `/data2`, or `data3`.
+
+
+## Install Conda
