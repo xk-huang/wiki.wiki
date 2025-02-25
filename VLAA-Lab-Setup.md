@@ -1,4 +1,13 @@
+## Before you start
+
 Use UCSC VPN.
+
+The storage of home is limited.
+
+Do not install conda at home `~/`!
+
+Clean `.cursor-server` `.cache` `.vscode-server` at home regularly, they take a lot of storage!
+
 
 ## SSH config
 
