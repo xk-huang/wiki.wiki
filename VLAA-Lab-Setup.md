@@ -77,7 +77,7 @@ mkdir -p $INSTALL_CONDA_DIR
 cd $INSTALL_CONDA_DIR
 
 wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
-bash Miniconda3-latest-Linux-x86_64.sh -p $INSTALL_CONDA_DIR/miniconda3
+bash Miniconda3-latest-Linux-x86_64.sh -b -p $INSTALL_CONDA_DIR/miniconda3
 ```
 
 If conda is not initialized.
