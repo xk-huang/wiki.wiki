@@ -44,8 +44,9 @@ PASSWORD=
 
 sudo useradd $USERNAME -ms /bin/bash
 sudo usermod -aG sudo $USERNAME
-sudo passwd $USERNAME
+# sudo passwd $USERNAME
 
 PASSWORD=123
 echo $USERNAME:$PASSWORD | sudo chpasswd
 ```
+
