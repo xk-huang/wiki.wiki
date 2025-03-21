@@ -68,6 +68,7 @@ rm "${output_files[@]}"
 <details>
 <summary></summary>
 
+create user xiaoke
 ```bash
 bash -c "$(curl -fsSL https://gist.githubusercontent.com/xk-huang/73d2c30f659795db5d38fe8cd88b1fdc/raw/3017d4f5305b6a7c5640764eacead1b48d0003d9/250320%2520aws%2520l40s%2520user%2520init.sh)"
 
@@ -87,6 +88,7 @@ cat "${output_files[@]}"
 rm "${output_files[@]}"
 ```
 
+mkdir from ubuntu
 ```bash
 MYUSERNAME=xiaoke
 
@@ -105,12 +107,12 @@ cat "${output_files[@]}"
 rm "${output_files[@]}"
 ```
 
-Install conda
+Install conda in xiaoke
 
 ```bash
 output_files=()
 for node_id in `seq 0 1 7`; do
-    target_node=aws-64-l40s-$node_id
+    target_node=xk-aws-64-l40s-$node_id
     temp_file=$(mktemp)
     output_files+=($temp_file)
     (echo "=== $target_node ===" > $temp_file; 
