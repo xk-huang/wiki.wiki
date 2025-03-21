@@ -112,7 +112,7 @@ Install conda in xiaoke
 ```bash
 output_files=()
 for node_id in `seq 0 1 7`; do
-    target_node=xk-aws-64-l40s-$node_id
+    target_node=xk-jump-aws-64-l40s-$node_id
     temp_file=$(mktemp)
     output_files+=($temp_file)
     (echo "=== $target_node ===" > $temp_file; 
