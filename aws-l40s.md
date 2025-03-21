@@ -114,7 +114,7 @@ for node_id in `seq 0 1 7`; do
     temp_file=$(mktemp)
     output_files+=($temp_file)
     (echo "=== $target_node ===" > $temp_file; 
-    ssh -o StrictHostKeyChecking=no $target_node "bash -c "$(curl -fsSL https://gist.githubusercontent.com/xk-huang/73d2c30f659795db5d38fe8cd88b1fdc/raw/293a6c5547d13a502b4a7f8f1e2f1bad74a9687a/code_env.sh)"" \
+    ssh -o StrictHostKeyChecking=no $target_node 'bash -c "$(curl -fsSL https://gist.githubusercontent.com/xk-huang/73d2c30f659795db5d38fe8cd88b1fdc/raw/293a6c5547d13a502b4a7f8f1e2f1bad74a9687a/code_env.sh)"' \
     >> $temp_file) &
     sleep 0.3
 done
