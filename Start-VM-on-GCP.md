@@ -1,7 +1,13 @@
-Create an instance; see the video.
-There are multiple steps to follow
+Create an instance.
+There are multiple steps to follow. (may see the video)
 
-Connect via "SSH" the bottom of the console
+Create Instance
+1. Click "GPUs", choose GPU type, number of GPUs
+2. "OS and storage", "Change", "Operating system" -> "Deep Learning on Linux", "Version" -> search "pytorch", all the way down and use the latest one, "Size" -> 200, "Select".
+3. "Advanced", "Provisoning model" -> "Spot", the hourly price should be 20.45 for 8xH100.
+
+Connect via "SSH" the bottom of the console。
+
 Type in "Y" to Install driver, 
 
 Merge disks into a giant one.
@@ -23,6 +29,8 @@ sudo mkdir /disk
 sudo mount /dev/my_volume_group/my_logical_volume   /disk
 ```
 
-Delete the instance after usage
-Mark "Skip graceful shutdown"
-Click delete
+Delete the instance when ending usage.
+
+Mark "Skip graceful shutdown".
+
+Click delete.
