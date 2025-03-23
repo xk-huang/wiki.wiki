@@ -12,7 +12,7 @@ Create Instance
 
 Connect via "SSH" the bottom of the console。
 
-Type in "Y" to Install driver, 
+Type in "y" and hit enter to Install driver, 
 
 Merge disks into a giant one.
 
