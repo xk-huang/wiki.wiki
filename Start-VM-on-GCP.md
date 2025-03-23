@@ -20,6 +20,8 @@ Check driver
 nvidia-smi
 ```
 
+(start persistent mode: `sudo nvidia-persistenced`)
+
 Merge disks into a giant one.
 
 ```bash
