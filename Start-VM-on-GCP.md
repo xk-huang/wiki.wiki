@@ -1,4 +1,5 @@
 Connect CB, login with UCSC account.
+Click "Access CloudBank Billing Accounts".
 Then login GCP.
 
 Create an instance.
