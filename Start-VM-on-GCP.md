@@ -1,3 +1,6 @@
+Connect cloudbank, login with UCSC account.
+Then login GCP.
+
 Create an instance.
 There are multiple steps to follow. (may see the video)
 
