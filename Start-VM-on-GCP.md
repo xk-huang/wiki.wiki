@@ -14,6 +14,12 @@ Connect via "SSH" the bottom of the console。
 
 Type in "y" and hit enter to Install driver, 
 
+Check driver
+
+```bash
+nvidia-smi
+```
+
 Merge disks into a giant one.
 
 ```bash
@@ -31,6 +37,11 @@ sudo mkfs.ext4 /dev/my_volume_group/my_logical_volume
 sudo mkdir /disk
 
 sudo mount /dev/my_volume_group/my_logical_volume   /disk
+```
+Check disk
+
+```
+df -h
 ```
 
 Delete the instance when ending usage.
