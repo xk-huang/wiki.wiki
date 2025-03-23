@@ -7,7 +7,7 @@ There are multiple steps to follow. (may see the video: https://drive.google.com
 
 Create Instance
 1. Click "GPUs", choose GPU type, number of GPUs
-2. "OS and storage", "Change", "Operating system" -> "Deep Learning on Linux", "Version" -> search "pytorch", all the way down and use the latest one, "Size" -> 200. "Existing Disks" -> "Deletion rule" -> "Keep boot disk". "Select".
+2. "OS and storage", "Change", "Operating system" -> "Deep Learning on Linux", "Version" -> search "pytorch", all the way down and use the latest one, "Size" -> 200. "Show Adcanced Configuration" -> "Deletion rule" -> "Keep boot disk". "Select".
 3. "Advanced", "Provisoning model" -> "Spot", the hourly price should be 20.45 for 8xH100.
 
 Connect via "SSH" the bottom of the console。
