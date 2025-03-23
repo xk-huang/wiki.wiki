@@ -1,4 +1,4 @@
-Usage: https://docs.google.com/spreadsheets/d/1xEpMAyZw_wT4E0m9ByzQf_1ivQYIDZiZSFBi4T9xQLE/edit?gid=0#gid=0
+usage: ask the owner for the sheet
 
 Check ip
 
