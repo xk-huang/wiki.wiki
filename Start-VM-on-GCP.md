@@ -2,7 +2,7 @@ Connect CB, login with UCSC account.
 Then login GCP.
 
 Create an instance.
-There are multiple steps to follow. (may see the video)
+There are multiple steps to follow. (may see the video: https://drive.google.com/file/d/19YSIdXXhQbo-GLnP7YvBG6Ev8Dr0iziE/view?usp=sharing)
 
 Create Instance
 1. Click "GPUs", choose GPU type, number of GPUs
