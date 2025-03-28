@@ -51,3 +51,11 @@ Delete the instance when ending usage.
 Mark "Skip graceful shutdown".
 
 Click delete.
+
+# Misc
+
+ssh forward agent keys:
+
+```bash
+ssh -A xxx.xxx.xxx.x
+```
