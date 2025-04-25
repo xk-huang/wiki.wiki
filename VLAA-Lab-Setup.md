@@ -1,12 +1,29 @@
+## Good resources to ramp-up
+
+"The Missing Semester of Your CS Education"
+- https://missing.csail.mit.edu/
+- Teach you the basic tools to survive wild west of CS
+
+"The Good Research Code Handbook"
+- https://goodresearch.dev/
+- Now you know how to use git to track file updates, manage the dev environment, write research code, and more.
+
+"How To Ask Questions The Smart Way"
+- http://www.catb.org/~esr/faqs/smart-questions.html
+- Learn how to learn is important. 
+- "Better teach a man how to fish than give him fish" (授人以渔不如授人以渔).
+
+
 ## Before you start
 
 Use UCSC VPN.
 
 The storage of home is limited.
 
-Do not install conda at home `~/`!
+Do not install conda, save data at home `~/`! Store them in `/data1`, `/data2`, or `data3`.
 
 Clean `.cursor-server`, `.cache`, `.vscode-server`, `.conda` at home regularly, they take a lot of storage!
+
 
 
 ## SSH config
