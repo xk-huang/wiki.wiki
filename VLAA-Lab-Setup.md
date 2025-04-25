@@ -71,15 +71,16 @@ Suppose you install the conda in `/data1/YOUR_NAME/miniconda3`.
 Edit **YOUR_NAME** to your name!!!!
 
 ```bash
-INSTALL_CONDA_DIR=/data1/YOUR_NAME/
+INSTALL_CONDA_DIR=/data1/YOUR_NAME/miniconda3
 
 mkdir -p $INSTALL_CONDA_DIR
 cd $INSTALL_CONDA_DIR
 
 wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
-bash Miniconda3-latest-Linux-x86_64.sh -b -p $INSTALL_CONDA_DIR/miniconda3
+bash Miniconda3-latest-Linux-x86_64.sh -b -p $INSTALL_CONDA_DIR
 ```
-
+> -b — batch mode, meaning don't ask me any questions during installation; just install with default settings.
+> -p /some/path — prefix; this tells it where to install Miniconda (i.e., the install location).
 If conda is not initialized.
 
 ```
