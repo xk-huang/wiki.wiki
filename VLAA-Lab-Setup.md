@@ -13,6 +13,7 @@
 - Learn how to ask questions. Save your time, save others as well. 
 - "Better teach a man how to fish than give him fish" (授人以渔不如授人以渔).
 
+"https://teachyourselfcs.com/"
 
 ## Before you start
 
