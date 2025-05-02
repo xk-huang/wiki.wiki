@@ -70,7 +70,8 @@ https://github.com/xk-huang/segment-caption-anything/blob/main/.gitignore
 ### clone github repo
 
 ```
-git remote add upstream git@github.com:microsoft/LLaVA-Med.git
+git remote add upstream git@github.com:{}/{}.git
+git fetch upstream
 ```
 
 ### Download Eval data
