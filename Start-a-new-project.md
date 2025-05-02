@@ -62,6 +62,10 @@ else
 fi
 ```
 
+### gitignore
+
+https://github.com/xk-huang/segment-caption-anything/blob/main/.gitignore
+
 
 ### Download Eval data
 
