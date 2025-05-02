@@ -26,6 +26,7 @@ BASE_DIR=??????
 cd $BASE_DIR
 wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
 bash Miniconda3-latest-Linux-x86_64.sh -p $BASE_DIR/miniconda3
+# bash Miniconda3-latest-Linux-x86_64.sh -p $BASE_DIR/miniconda3 -b
 
 # source ~/.bashrc
 source activate base
