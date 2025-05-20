@@ -3,28 +3,7 @@
 Definitely check this lecture [The Missing Semester of Your CS Education - MIT](https://missing.csail.mit.edu/)!
 It covers most of the content in this wiki.
 
-## Try my dev env!
 
-I use zsh + Oh-my-zsh + Tmux to boost my development experience.
-
-- **WARNING**: I changed the default trigger key binding of tmux from `CTRL+B` to `CTRL+A` like https://hamvocke.com/blog/a-guide-to-customizing-your-tmux-conf/. And I also re-mapped `CTRL` to `Caps Locks`.
-
-You can simply run this command to set it up:
-
-```shell
-bash -c "$(curl -fsSL https://raw.githubusercontent.com/xk-huang/dotfiles/main/scripts/setup_env.sh)"
-```
-
-The file can be accessed here: https://github.com/xk-huang/dotfiles/blob/main/scripts/setup_env.sh.
-
-<details>
-<summary> To update env </summary>
-
-```shell
-bash -c "$(curl -fsSL https://raw.githubusercontent.com/xk-huang/dotfiles/main/scripts/update_env.sh)"
-```
-
-</details>
 
 ## Prepare Account
 
@@ -206,3 +185,26 @@ DO NOT INSTALL `conda`/`miniconda` in home!!!
 DO NOT INSTALL `conda`/`miniconda` in home!!!
 
 DO NOT INSTALL `conda`/`miniconda` in home!!!
+
+## Try my dev env!
+
+I use zsh + Oh-my-zsh + Tmux to boost my development experience.
+
+- **WARNING**: I changed the default trigger key binding of tmux from `CTRL+B` to `CTRL+A` like https://hamvocke.com/blog/a-guide-to-customizing-your-tmux-conf/. And I also re-mapped `CTRL` to `Caps Locks`.
+
+You can simply run this command to set it up:
+
+```shell
+bash -c "$(curl -fsSL https://raw.githubusercontent.com/xk-huang/dotfiles/main/scripts/setup_env.sh)"
+```
+
+The file can be accessed here: https://github.com/xk-huang/dotfiles/blob/main/scripts/setup_env.sh.
+
+<details>
+<summary> To update env </summary>
+
+```shell
+bash -c "$(curl -fsSL https://raw.githubusercontent.com/xk-huang/dotfiles/main/scripts/update_env.sh)"
+```
+
+</details>
