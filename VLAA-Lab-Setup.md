@@ -92,11 +92,9 @@ Edit **YOUR_NAME** to your name!!!!
 YOUR_NAME=vlaa_lab_mate
 INSTALL_CONDA_DIR=/data1/"${YOUR_NAME}"/misc/miniconda3
 
-mkdir -p $INSTALL_CONDA_DIR
-cd $INSTALL_CONDA_DIR
-
-wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
-bash Miniconda3-latest-Linux-x86_64.sh -b -p $INSTALL_CONDA_DIR
+wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh -O /tmp/miniconda.sh
+bash /tmp/miniconda.sh -b -p $INSTALL_CONDA_DIR -u
+rm /tmp/miniconda.sh
 ```
 > -b — batch mode, meaning don't ask me any questions during installation; just install with default settings.
 > -p /some/path — prefix; this tells it where to install Miniconda (i.e., the install location).
