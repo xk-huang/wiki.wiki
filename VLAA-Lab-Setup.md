@@ -90,7 +90,7 @@ Edit **YOUR_NAME** to your name!!!!
 
 ```bash
 YOUR_NAME=vlaa_lab_mate
-INSTALL_CONDA_DIR=/data1/"${YOUR_NAME}"/miniconda3
+INSTALL_CONDA_DIR=/data1/"${YOUR_NAME}"/misc/miniconda3
 
 mkdir -p $INSTALL_CONDA_DIR
 cd $INSTALL_CONDA_DIR
