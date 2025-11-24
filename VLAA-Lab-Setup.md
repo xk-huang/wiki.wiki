@@ -89,7 +89,8 @@ Suppose you install the conda in `/data1/YOUR_NAME/miniconda3`.
 Edit **YOUR_NAME** to your name!!!!
 
 ```bash
-INSTALL_CONDA_DIR=/data1/YOUR_NAME/miniconda3
+YOUR_NAME=vlaa_lab_mate
+INSTALL_CONDA_DIR=/data1/"${YOUR_NAME}"/miniconda3
 
 mkdir -p $INSTALL_CONDA_DIR
 cd $INSTALL_CONDA_DIR
