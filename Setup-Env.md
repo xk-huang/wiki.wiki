@@ -160,8 +160,10 @@ Host xxx
 Make sure `ssh-agent` is installed.
 
 ```
-eval "$(ssh-agent -s)"
+# Optional
+# eval "$(ssh-agent -s)"
 # Output：Agent pid xxxxx
+
 ssh-add ~/.ssh/YOUR_SSH_PRIVATE_KEY
 # Output：Identity added: YOUR_SSH_PRIVATE_KEY (xxxx)
 ```
