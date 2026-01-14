@@ -157,7 +157,7 @@ Host xxx
     ForwardAgent Yes
 ```
 
-Make sure `ssh-agent` is installed.
+Add ssh key.
 
 ```
 # Optional
