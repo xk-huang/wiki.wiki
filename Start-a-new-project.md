@@ -21,7 +21,7 @@ CURATOR_CACHE_DIR=cache/curator
 If you do not have conda, install mini conda by the following commands. Change `??????` to your target path:
 
 ```shell
-BASE_DIR=/.../.../
+BASE_DIR=/???/???/
 
 wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh -P /tmp
 
@@ -35,7 +35,7 @@ bash /tmp/Miniconda3-latest-Linux-x86_64.sh -p $BASE_DIR/miniconda3
 Config the conda installation
 
 ```bash
-source /.../.../miniconda3/bin/activate
+source /???/???/miniconda3/bin/activate
 
 # double check the activation is the conda you want
 conda info | grep "base environment"
@@ -44,7 +44,7 @@ conda info | grep "base environment"
 Add the activation to `*rc` file, e.g., `~/.bashrc`, `~/.zshr`, etc.
 
 ```bash
-source /.../.../miniconda3/bin/activate
+source /???/???/miniconda3/bin/activate
 ```
 
 
