@@ -5,10 +5,10 @@ This is an example docs from https://github.com/UCSC-VLAA/m1/blob/main/docs/ENV.
 create a `.env` file by `touch .env`, add the following content, and change `??????` variables by changing to your own ones.
 
 ```bash
-WANDB_API_KEY==?????????
-WANDB_PROJECT=m1
-WANDB_MODE=online
-WANDB_ENTITY==?????????
+WANDB_API_KEY=????????? # your wandb api key
+WANDB_PROJECT=m1 # your project name
+WANDB_MODE=online # wandb mode: online, disabled, etc.
+WANDB_ENTITY=??? # your wandb username
 
 HF_HOME=cache/
 
