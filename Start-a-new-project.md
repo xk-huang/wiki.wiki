@@ -46,7 +46,7 @@ Add the activation to `*rc` file, e.g., `~/.bashrc`, `~/.zshr`, etc.
 ```bash
 source /???/???/miniconda3/bin/activate
 
-export PATH="/nfs/xkhuang/miniconda3/bin:$PATH"
+export PATH="/???/???/miniconda3/bin:$PATH"
 ```
 
 
