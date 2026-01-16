@@ -21,7 +21,7 @@ CURATOR_CACHE_DIR=cache/curator
 If you do not have conda, install mini conda by the following commands. Change `??????` to your target path:
 
 ```shell
-BASE_DIR=/.../...
+BASE_DIR=/.../.../
 
 wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh -P /tmp
 
@@ -30,12 +30,66 @@ bash /tmp/Miniconda3-latest-Linux-x86_64.sh -p $BASE_DIR/miniconda3
 
 # without interactive mode
 # bash /tmp/Miniconda3-latest-Linux-x86_64.sh -p $BASE_DIR/miniconda3 -b
+```
 
-# source ~/.bashrc
-source activate base
+Config the conda installation
+
+```bash
+source /.../.../miniconda3/bin/activate
+
+# double check the activation is the conda you want
+conda info | grep "base environment"
+```
+
+Add the activation to `*rc` file, e.g., `~/.bashrc`, `~/.zshr`, etc.
+
+```bash
+source /.../.../miniconda3/bin/activate
 ```
 
 
+Tools
+
+After you activate the conda environment, install the below tools.
+
+```bash
+conda install -c conda-forge -y \
+    gpustat \
+    codex \
+    ncdu \
+    ripgrep \
+    fd-find \
+    zoxide \
+    fzf \
+    eza \
+    dust \
+    bat \
+    git-delta \
+    sd \
+    hyperfine \
+    tldr \
+    neovim
+
+conda install -c auto -y \
+    pssh
+```
+
+Add the snippets to `*rc` files, e.g., `~/.bashrc`, `~/.zshr`, etc.
+
+```bash
+eval "$(zoxide init zsh)"
+eval "$(fzf --zsh)"
+
+alias ls='eza'
+alias ll='eza -l --git'
+alias la='eza -la --git'
+alias tree='eza --tree'
+alias cat='bat'
+alias du='dust'
+alias cd='z'
+alias f='fd'
+alias ff='fd | fzf'
+```
 
 Install pytorch and other libraries. We assume the cuda is 12.4.
 
