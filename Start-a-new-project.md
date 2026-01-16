@@ -2,7 +2,7 @@ This is an example docs from https://github.com/UCSC-VLAA/m1/blob/main/docs/ENV.
 
 # ENV
 
-create a `.env` file by `touch .env`, add the following content, and change `??????` variables by changing to your own ones.
+create a `.env` file by `touch .env`, add the following content, and change `???` variables by changing to your own ones.
 
 ```bash
 WANDB_API_KEY=??? # your wandb api key
