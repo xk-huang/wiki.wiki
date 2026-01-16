@@ -1,4 +1,4 @@
-This is an example docs from https://github.com/UCSC-VLAA/m1/blob/main/docs/ENV.md
+This is an example docs adapted from https://github.com/UCSC-VLAA/m1/blob/main/docs/ENV.md
 
 # ENV
 
