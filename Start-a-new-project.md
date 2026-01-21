@@ -92,7 +92,6 @@ alias la='eza -la --git'
 alias tree='eza --tree'
 alias cat='bat'
 alias du='dust'
-alias cd='z'
 alias f='fd'
 alias ff='fd | fzf'
 ```
