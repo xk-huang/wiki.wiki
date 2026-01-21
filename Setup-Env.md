@@ -148,7 +148,7 @@ Host jump-machine
 Connect the server like `ssh my_super_fast_server_3-jump`.
 
 
-### Forward ssh key
+### Forward ssh key (IMPORTANT)
 
 Edit `~/.ssh/config`, add the` ForwardAgent yes` line 
 
