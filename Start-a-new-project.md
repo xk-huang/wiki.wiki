@@ -71,7 +71,8 @@ conda install -c conda-forge -y \
     hyperfine \
     tldr \
     neovim \
-    yazi
+    yazi \
+    unzip
 
 
 conda install -c auto -y \
