@@ -70,7 +70,9 @@ conda install -c conda-forge -y \
     sd \
     hyperfine \
     tldr \
-    neovim
+    neovim \
+    yazi
+
 
 conda install -c auto -y \
     pssh
