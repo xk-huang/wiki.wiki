@@ -72,7 +72,8 @@ conda install -c conda-forge -y \
     tldr \
     neovim \
     yazi \
-    unzip
+    unzip \
+    jq
 
 
 conda install -c auto -y \
