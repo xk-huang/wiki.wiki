@@ -75,9 +75,9 @@ conda install -c conda-forge -y \
     unzip \
     jq
 
-
-conda install -c auto -y \
-    pssh
+# Old stuff
+# conda install -c auto -y \
+#     pssh
 ```
 
 Add the snippets to `*rc` files, e.g., `~/.bashrc`, `~/.zshr`, etc.
