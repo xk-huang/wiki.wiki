@@ -96,6 +96,8 @@ alias f='fd'
 alias ff='fd | fzf'
 ```
 
+---
+
 > End here...
 
 ---
