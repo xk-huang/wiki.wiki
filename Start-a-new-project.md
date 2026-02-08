@@ -96,6 +96,11 @@ alias f='fd'
 alias ff='fd | fzf'
 ```
 
+> End here...
+
+---
+
+
 Install pytorch and other libraries. We assume the cuda is 12.4.
 
 
