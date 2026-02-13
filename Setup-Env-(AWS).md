@@ -24,7 +24,7 @@ sudo usermod -aG sudo "$user_name"
 echo "$user_name:$temp_password" | sudo chpasswd
 
 # ===== Force password change on first login =====
-sudo chage -d 0 "$user_name"
+# sudo chage -d 0 "$user_name"
 
 echo "User $user_name created with UID=$uid and GID=$gid"
 ```
@@ -38,7 +38,21 @@ sudo mount -t nfs4 -o nfsvers=4.1,rsize=1048576,wsize=1048576,hard,timeo=600,ret
 
 Copy files
 
-```
+```bash
 /efs/xhuan192/setup_env/create_user.sh
 /efs/xhuan192/setup_env/id_ed25519.pub
+```
+
+Create user on multiple hosts.
+
+```bash
+pssh -i -h hosts-aws.txt "bash /efs/xhuan192/setup_env/create_user.sh" 
+
+pssh -i -h hosts-aws.txt \
+"sudo mkdir -p /home/xhuan192/.ssh && \
+sudo bash -c 'cat /efs/xhuan192/setup_env/id_ed25519.pub >> /home/xhuan192/.ssh/authorized_keys' && \
+sudo chown -R xhuan192:xhuan192 /home/xhuan192/.ssh && \
+sudo chmod 700 /home/xhuan192/.ssh && \
+sudo chmod 600 /home/xhuan192/.ssh/authorized_keys"
+
 ```
