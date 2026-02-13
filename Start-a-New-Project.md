@@ -73,7 +73,10 @@ conda install -c conda-forge -y \
     neovim \
     yazi \
     unzip \
-    jq
+    jq \
+    iotop \
+    sysstat \
+    speedtest-cli
 
 # Old stuff
 # conda install -c auto -y \
