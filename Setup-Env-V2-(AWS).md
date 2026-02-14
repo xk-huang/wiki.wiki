@@ -117,6 +117,7 @@ Create user and set it up on multiple hosts.
 username=""
 pssh -i -h hosts-aws.txt "bash /efs/${username}/setup_env/create_user.sh" 
 
+# config ssh-key
 pssh -i -h hosts-aws.txt \
 "sudo mkdir -p /home/${username}/.ssh && \
 sudo bash -c 'cat /efs/${username}/setup_env/id_ed25519.pub >> /home/${username}/.ssh/authorized_keys' && \
@@ -124,6 +125,7 @@ sudo chown -R ${username}:${username} /home/xhuan192/.ssh && \
 sudo chmod 700 /home/${username}/.ssh && \
 sudo chmod 600 /home/${username}/.ssh/authorized_keys"
 
+# config sudo
 pssh -i -h hosts-aws.txt \
 "echo '${username} ALL=(ALL) NOPASSWD: ALL' | sudo tee /etc/sudoers.d/${username} > /dev/null && sudo chmod 440 /etc/sudoers.d/${username} && sudo visudo -cf /etc/sudoers.d/${username}"
 
