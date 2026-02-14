@@ -114,20 +114,20 @@ EOF
 Create user and set it up on multiple hosts.
 
 ```bash
-username=""
-pssh -i -h hosts-aws.txt "bash /efs/${username}/setup_env/create_user.sh" 
+user_name=""
+pssh -i -h hosts-aws.txt "bash /efs/${user_name}/setup_env/create_user.sh" 
 
 # config ssh-key
 pssh -i -h hosts-aws.txt \
-"sudo mkdir -p /home/${username}/.ssh && \
-sudo bash -c 'cat /efs/${username}/setup_env/id_ed25519.pub >> /home/${username}/.ssh/authorized_keys' && \
-sudo chown -R ${username}:${username} /home/xhuan192/.ssh && \
-sudo chmod 700 /home/${username}/.ssh && \
-sudo chmod 600 /home/${username}/.ssh/authorized_keys"
+"sudo mkdir -p /home/${user_name}/.ssh && \
+sudo bash -c 'cat /efs/${user_name}/setup_env/id_ed25519.pub >> /home/${user_name}/.ssh/authorized_keys' && \
+sudo chown -R ${user_name}:${user_name} /home/xhuan192/.ssh && \
+sudo chmod 700 /home/${user_name}/.ssh && \
+sudo chmod 600 /home/${user_name}/.ssh/authorized_keys"
 
 # config sudo
 pssh -i -h hosts-aws.txt \
-"echo '${username} ALL=(ALL) NOPASSWD: ALL' | sudo tee /etc/sudoers.d/${username} > /dev/null && sudo chmod 440 /etc/sudoers.d/${username} && sudo visudo -cf /etc/sudoers.d/${username}"
+"echo '${user_name} ALL=(ALL) NOPASSWD: ALL' | sudo tee /etc/sudoers.d/${user_name} > /dev/null && sudo chmod 440 /etc/sudoers.d/${user_name} && sudo visudo -cf /etc/sudoers.d/${user_name}"
 
-pssh -i -h hosts-aws.txt 'bash /efs/${username}/setup_env/install_conda.sh'
+pssh -i -h hosts-aws.txt 'bash /efs/${user_name}/setup_env/install_conda.sh'
 ```
