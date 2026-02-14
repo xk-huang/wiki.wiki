@@ -2,6 +2,28 @@ This is an example docs adapted from https://github.com/UCSC-VLAA/m1 and https:/
 
 # ENV
 
+
+zsh + Oh-my-zsh + Tmux.
+
+- **WARNING**: I changed the default trigger key binding of tmux from `CTRL+B` to `CTRL+A` like https://hamvocke.com/blog/a-guide-to-customizing-your-tmux-conf/. And I also re-mapped `CTRL` to `Caps Locks`.
+
+You can simply run this command to set it up:
+
+```shell
+bash -c "$(curl -fsSL https://raw.githubusercontent.com/xk-huang/dotfiles/main/scripts/setup_env.sh)"
+```
+
+The file can be accessed here: https://github.com/xk-huang/dotfiles/blob/main/scripts/setup_env.sh.
+
+<details>
+<summary> To update env </summary>
+
+```shell
+bash -c "$(curl -fsSL https://raw.githubusercontent.com/xk-huang/dotfiles/main/scripts/update_env.sh)"
+```
+
+</details>
+
 create a `.env` file by `touch .env`, add the following content, and change `???` variables by changing to your own ones.
 
 ```bash
