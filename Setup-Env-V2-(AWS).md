@@ -41,9 +41,75 @@ Copy files
 ```bash
 /efs/xhuan192/setup_env/create_user.sh
 /efs/xhuan192/setup_env/id_ed25519.pub
+/efs/xhuan192/setup_env/install_conda.sh
 ```
 
-Create user on multiple hosts.
+Save `/efs/xhuan192/setup_env/setup_conda.sh`
+```
+#!/bin/bash
+set -euo pipefail
+
+bash -c "$(curl -fsSL https://raw.githubusercontent.com/xk-huang/dotfiles/main/scripts/setup_env.sh)"
+
+wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh -P /tmp
+
+# without interactive mode
+bash /tmp/Miniconda3-latest-Linux-x86_64.sh -p $HOME/miniconda3 -b -u
+
+grep -qxF 'export PATH="$HOME/miniconda3/bin:$PATH"' ~/.zshrc || \
+echo 'export PATH="$HOME/miniconda3/bin:$PATH"' >> ~/.zshrc
+
+source /$HOME/miniconda3/bin/activate
+
+# double check the activation is the conda you want
+conda info | grep "base environment"
+
+
+# accept conda
+conda tos accept --override-channels --channel https://repo.anaconda.com/pkgs/main
+conda tos accept --override-channels --channel https://repo.anaconda.com/pkgs/r
+
+conda install -c conda-forge -y \
+    gpustat \
+    codex \
+    ncdu \
+    ripgrep \
+    fd-find \
+    zoxide \
+    fzf \
+    eza \
+    dust \
+    bat \
+    git-delta \
+    sd \
+    hyperfine \
+    tldr \
+    neovim \
+    yazi \
+    unzip \
+    jq \
+    iotop \
+    sysstat \
+    speedtest-cli
+
+grep -q "zoxide init zsh" ~/.zshrc || cat << 'EOF' >> ~/.zshrc
+
+eval "$(zoxide init zsh)"
+eval "$(fzf --zsh)"
+
+alias ls='eza'
+alias ll='eza -l --git'
+alias la='eza -la --git'
+alias tree='eza --tree'
+alias cat='bat'
+alias du='dust'
+alias f='fd'
+alias ff='fd | fzf'
+
+EOF
+```
+
+Create user and set it up on multiple hosts.
 
 ```bash
 pssh -i -h hosts-aws.txt "bash /efs/xhuan192/setup_env/create_user.sh" 
@@ -55,4 +121,5 @@ sudo chown -R xhuan192:xhuan192 /home/xhuan192/.ssh && \
 sudo chmod 700 /home/xhuan192/.ssh && \
 sudo chmod 600 /home/xhuan192/.ssh/authorized_keys"
 
+pssh -i -h hosts-aws.txt 'bash /efs/xhuan192/setup_env/install_conda.sh'
 ```
