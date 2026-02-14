@@ -7,7 +7,7 @@ Create new user on remote nodes.
 user_name=""
 uid=""
 gid=""
-temp_password="TempPassword123!"
+temp_password="$(openssl rand -base64 16)"
 
 # ===== Create group if it doesn't exist =====
 if ! getent group "$gid" > /dev/null; then
@@ -25,6 +25,7 @@ echo "$user_name:$temp_password" | sudo chpasswd
 
 # ===== Force password change on first login =====
 # sudo chage -d 0 "$user_name"
+sudo chage -d -1 "$user_name"
 
 echo "User $user_name created with UID=$uid and GID=$gid"
 ```
@@ -113,14 +114,18 @@ EOF
 Create user and set it up on multiple hosts.
 
 ```bash
-pssh -i -h hosts-aws.txt "bash /efs/xhuan192/setup_env/create_user.sh" 
+username=""
+pssh -i -h hosts-aws.txt "bash /efs/${username}/setup_env/create_user.sh" 
 
 pssh -i -h hosts-aws.txt \
-"sudo mkdir -p /home/xhuan192/.ssh && \
-sudo bash -c 'cat /efs/xhuan192/setup_env/id_ed25519.pub >> /home/xhuan192/.ssh/authorized_keys' && \
-sudo chown -R xhuan192:xhuan192 /home/xhuan192/.ssh && \
-sudo chmod 700 /home/xhuan192/.ssh && \
-sudo chmod 600 /home/xhuan192/.ssh/authorized_keys"
+"sudo mkdir -p /home/${username}/.ssh && \
+sudo bash -c 'cat /efs/${username}/setup_env/id_ed25519.pub >> /home/${username}/.ssh/authorized_keys' && \
+sudo chown -R ${username}:${username} /home/xhuan192/.ssh && \
+sudo chmod 700 /home/${username}/.ssh && \
+sudo chmod 600 /home/${username}/.ssh/authorized_keys"
 
-pssh -i -h hosts-aws.txt 'bash /efs/xhuan192/setup_env/install_conda.sh'
+pssh -i -h hosts-aws.txt \
+"echo '${username} ALL=(ALL) NOPASSWD: ALL' | sudo tee /etc/sudoers.d/${username} > /dev/null && sudo chmod 440 /etc/sudoers.d/${username} && sudo visudo -cf /etc/sudoers.d/${username}"
+
+pssh -i -h hosts-aws.txt 'bash /efs/${username}/setup_env/install_conda.sh'
 ```
