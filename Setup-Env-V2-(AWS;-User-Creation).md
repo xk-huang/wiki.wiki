@@ -1,4 +1,12 @@
-Create new user on remote nodes.
+
+Mount 
+
+```
+sudo mkdir -p /efs
+sudo mount -t nfs4 -o nfsvers=4.1,rsize=1048576,wsize=1048576,hard,timeo=600,retrans=2,noresvport fs-0a1792d3c7c479e0d.efs.us-west-2.amazonaws.com:/ /efs
+```
+
+Create new user on remote nodes with the script `setup_env/create_user.sh`.
 
 ```bash
 #!/bin/bash
@@ -30,12 +38,6 @@ sudo chage -d -1 "$user_name"
 echo "User $user_name created with UID=$uid and GID=$gid"
 ```
 
-Mount 
-
-```
-sudo mkdir -p /efs
-sudo mount -t nfs4 -o nfsvers=4.1,rsize=1048576,wsize=1048576,hard,timeo=600,retrans=2,noresvport fs-0a1792d3c7c479e0d.efs.us-west-2.amazonaws.com:/ /efs
-```
 
 Copy files
 
@@ -46,7 +48,7 @@ user_name=""
 /efs/${user_name}/setup_env/install_conda.sh
 ```
 
-Save `/efs/${user_name}/setup_env/setup_conda.sh`
+Create conda env with `/efs/${user_name}/setup_env/setup_conda.sh`
 ```
 #!/bin/bash
 set -euo pipefail
