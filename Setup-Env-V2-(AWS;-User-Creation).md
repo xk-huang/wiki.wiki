@@ -105,8 +105,6 @@ alias ls='eza'
 alias ll='eza -l --git'
 alias la='eza -la --git'
 alias tree='eza --tree'
-alias cat='bat'
-alias du='dust'
 alias f='fd'
 alias ff='fd | fzf'
 
