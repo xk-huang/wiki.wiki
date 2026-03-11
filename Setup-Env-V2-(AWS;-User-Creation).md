@@ -129,5 +129,5 @@ sudo chmod 600 /home/${user_name}/.ssh/authorized_keys"
 pssh -i -h hosts-aws.txt \
 "echo '${user_name} ALL=(ALL) NOPASSWD: ALL' | sudo tee /etc/sudoers.d/${user_name} > /dev/null && sudo chmod 440 /etc/sudoers.d/${user_name} && sudo visudo -cf /etc/sudoers.d/${user_name}"
 
-pssh -i -h hosts-aws.txt 'bash /efs/${user_name}/setup_env/install_conda.sh'
+pssh -i -h hosts-aws.txt "bash /efs/${user_name}/setup_env/install_conda.sh"
 ```
