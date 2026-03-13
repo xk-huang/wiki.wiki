@@ -38,6 +38,32 @@ OPENAI_API_KEY=???
 CURATOR_CACHE_DIR=cache/curator
 ```
 
+<details>
+<summary> Load env function </summary>
+
+```
+# load dotenv file
+function load_dotenv() {
+    if [[ -f $1 ]]; then
+        echo "Found dotenv file at $1.\nLoading environment variables from it."
+        set -a
+        source $1
+        set +a
+    else
+        echo "No dotenv file found at: $1"
+    fi
+}
+alias lde="load_dotenv"
+
+if [[ -f .env ]]; then
+    load_dotenv .env
+else
+    echo "No dotenv file found."
+fi
+```
+
+<\details>
+
 ## Conda
 
 If you do not have conda, install mini conda by the following commands. Change `??????` to your target path:
