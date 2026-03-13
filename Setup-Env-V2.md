@@ -62,7 +62,7 @@ else
 fi
 ```
 
-<\details>
+</details>
 
 ## Conda
 
