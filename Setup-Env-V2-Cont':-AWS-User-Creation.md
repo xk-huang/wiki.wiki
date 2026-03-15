@@ -123,7 +123,7 @@ pssh -i -h hosts-aws.txt "bash /efs/${user_name}/setup_env/create_user.sh"
 pssh -i -h hosts-aws.txt \
 "sudo mkdir -p /home/${user_name}/.ssh && \
 sudo bash -c 'cat /efs/${user_name}/setup_env/id_ed25519.pub >> /home/${user_name}/.ssh/authorized_keys' && \
-sudo chown -R ${user_name}:${user_name} /home/xhuan192/.ssh && \
+sudo chown -R ${user_name}:${user_name} /home/${user_name}/.ssh && \
 sudo chmod 700 /home/${user_name}/.ssh && \
 sudo chmod 600 /home/${user_name}/.ssh/authorized_keys"
 
@@ -133,3 +133,19 @@ pssh -i -h hosts-aws.txt \
 
 pssh -i -h hosts-aws.txt "bash /efs/${user_name}/setup_env/install_conda.sh"
 ```
+
+<details>
+<summary>Example</summary>
+
+```bash
+user_name=
+
+sudo mkdir -p /home/${user_name}/.ssh && \
+curl -L https://gist.githubusercontent.com/xk-huang/cfa0e4689f1a91dfb194a4b037a0d85a/raw \
+  | tr -d '\r' | sudo tee -a /home/${user_name}/.ssh/authorized_keys && \
+sudo chown -R ${user_name}:${user_name} /home/${user_name}/.ssh && \
+sudo chmod 700 /home/${user_name}/.ssh && \
+sudo chmod 600 /home/${user_name}/.ssh/authorized_keys
+```
+
+</details>
