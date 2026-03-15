@@ -75,12 +75,14 @@ If you do not have conda, install mini conda by the following commands. Change `
 BASE_DIR=$HOME
 
 wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh -P /tmp
-
 # interactive mode
-bash /tmp/Miniconda3-latest-Linux-x86_64.sh -p $BASE_DIR/miniconda3 
-
+# bash /tmp/Miniconda3-latest-Linux-x86_64.sh -p $BASE_DIR/miniconda3 
 # without interactive mode
-# bash /tmp/Miniconda3-latest-Linux-x86_64.sh -p $BASE_DIR/miniconda3 -b
+bash /tmp/Miniconda3-latest-Linux-x86_64.sh -p $BASE_DIR/miniconda3 -b
+
+# If Exec format error
+wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-aarch64.sh -P /tmp
+bash /tmp/Miniconda3-latest-Linux-aarch64.sh -p $BASE_DIR/miniconda3 -b
 ```
 
 Config the conda installation
