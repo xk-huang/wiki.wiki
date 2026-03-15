@@ -27,6 +27,8 @@ sudo useradd -u "$uid" -g "$gid" -m -s /bin/bash "$user_name"
 
 # ===== Add user to sudo group =====
 sudo usermod -aG sudo "$user_name"
+# echo "${user_name} ALL=(ALL) NOPASSWD:ALL" | sudo tee /etc/sudoers.d/${user_name} && sudo chmod 440 /etc/sudoers.d/${user_name}
+# sudo -l -U ${user_name}
 
 # ===== Set temporary password (non-interactive) =====
 echo "$user_name:$temp_password" | sudo chpasswd
