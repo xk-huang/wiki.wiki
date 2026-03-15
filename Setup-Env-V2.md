@@ -113,6 +113,9 @@ Tools
 After you activate the conda environment, install the below tools.
 
 ```bash
+conda tos accept --override-channels --channel https://repo.anaconda.com/pkgs/main
+conda tos accept --override-channels --channel https://repo.anaconda.com/pkgs/r
+
 conda install -c conda-forge -y \
     gpustat \
     codex \
@@ -133,8 +136,10 @@ conda install -c conda-forge -y \
     unzip \
     jq \
     iotop \
-    sysstat \
-    speedtest-cli
+    speedtest-cli \
+    sysstat # This may not exist in aarch64
+
+
 
 # Old stuff
 # conda install -c auto -y \
@@ -153,6 +158,32 @@ alias la='eza -la --git'
 alias tree='eza --tree'
 alias f='fd'
 alias ff='fd | fzf'
+```
+
+```bash
+cat 
+eval "$(zoxide init zsh)"
+eval "$(fzf --zsh)"
+
+alias ls='eza'
+alias ll='eza -l --git'
+alias la='eza -la --git'
+alias tree='eza --tree'
+alias f='fd'
+alias ff='fd | fzf'
+```
+```bash
+cat <<'EOF' >> ~/.zshrc
+eval "$(zoxide init zsh)"
+eval "$(fzf --zsh)"
+
+alias ls='eza'
+alias ll='eza -l --git'
+alias la='eza -la --git'
+alias tree='eza --tree'
+alias f='fd'
+alias ff='fd | fzf'
+EOF
 ```
 
 ---
