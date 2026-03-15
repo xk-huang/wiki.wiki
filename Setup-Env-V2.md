@@ -159,19 +159,6 @@ alias tree='eza --tree'
 alias f='fd'
 alias ff='fd | fzf'
 ```
-
-```bash
-cat 
-eval "$(zoxide init zsh)"
-eval "$(fzf --zsh)"
-
-alias ls='eza'
-alias ll='eza -l --git'
-alias la='eza -la --git'
-alias tree='eza --tree'
-alias f='fd'
-alias ff='fd | fzf'
-```
 ```bash
 cat <<'EOF' >> ~/.zshrc
 eval "$(zoxide init zsh)"
