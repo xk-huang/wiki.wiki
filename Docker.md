@@ -224,6 +224,10 @@ Show the building history:
 
 # Remapping username in container (thus no `root` when running processes in the container)
 
+[Update: 26/03/21] Just use host-level script to create the user and permission in the container! See https://github.com/xk-huang/DataStudio-dev/blob/main/dev/scripts/infer_kimi_k2p5/kube_resource_config/exec_pod_as_host_user_simple.sh
+
+---
+
 search "docker nvidia container username mapping"
 
 Official guide from NVIDIA for running docker with a specified user.
