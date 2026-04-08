@@ -55,7 +55,7 @@ Create conda env with `/efs/${user_name}/setup_env/setup_conda.sh`
 #!/bin/bash
 set -euo pipefail
 
-bash -c "$(curl -fsSL https://raw.githubusercontent.com/xk-huang/dotfiles/main/scripts/setup_env.sh)"
+bash -c "$(curl -fsSL https://raw.githubusercontent.com/xk-huang/dotfiles/main/scripts/setup_env_shell.sh)"
 
 wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh -P /tmp
 
