@@ -10,19 +10,11 @@ zsh + Oh-my-zsh + Tmux.
 You can simply run this command to set it up:
 
 ```shell
-bash -c "$(curl -fsSL https://raw.githubusercontent.com/xk-huang/dotfiles/main/scripts/setup_env.sh)"
+bash -c "$(curl -fsSL https://raw.githubusercontent.com/xk-huang/dotfiles/main/scripts/setup_env_shell.sh)"
 ```
 
-The file can be accessed here: https://github.com/xk-huang/dotfiles/blob/main/scripts/setup_env.sh.
+The file can be accessed here: https://github.com/xk-huang/dotfiles/blob/main/scripts/setup_env_shell.sh.
 
-<details>
-<summary> To update env </summary>
-
-```shell
-bash -c "$(curl -fsSL https://raw.githubusercontent.com/xk-huang/dotfiles/main/scripts/update_env.sh)"
-```
-
-</details>
 
 create a `.env` file by `touch .env`, add the following content, and change `???` variables by changing to your own ones.
 
