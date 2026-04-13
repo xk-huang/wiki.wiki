@@ -31,7 +31,7 @@ RUN sed -i 's/^torch==1.9.1//' /tmp/requirements.txt && \
 ## Commands
 
 ```shell
-IMAGE_NAME="unetr:240416"
+IMAGE_NAME="nvcr.io/nvidia/pytorch:24.06-py3"
 docker build -t $IMAGE_NAME -f docker/dockerfile .
 
 BASE_WS=$(pwd)
