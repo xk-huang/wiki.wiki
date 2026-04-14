@@ -10,7 +10,7 @@ zsh + Oh-my-zsh + Tmux.
 You can simply run this command to set it up:
 
 ```shell
-bash -c "$(curl -fsSL https://raw.githubusercontent.com/xk-huang/dotfiles/main/scripts/setup_env_shell.sh)"
+bash -x -c "$(curl -fsSL https://raw.githubusercontent.com/xk-huang/dotfiles/main/scripts/setup_env_shell.sh)"
 ```
 
 The file can be accessed here: https://github.com/xk-huang/dotfiles/blob/main/scripts/setup_env_shell.sh.
