@@ -1,5 +1,4 @@
-
-
+Start a container
 
 ```bash
 docker run -td \
@@ -18,7 +17,10 @@ docker exec -it nvcr-pytorch bash
 No need to remapping users: use a trick: https://github.com/xk-huang/kube_resource_config/blob/main/open_pod_shell_as_host_user.sh.
 
 ```bash
-docker exec -it -u 0:0 nvcr-pytorch bash -lc "$(curl -fsSL 'https://raw.githubusercontent.com/xk-huang/dotfiles/refs/heads/main/scripts/open_container_shell_as_host_user.sh')" bash "$USER" "$(id -u)" "$(id -g)"
+launch_script=https://raw.githubusercontent.com/xk-huang/dotfiles/refs/heads/main/scripts/open_container_shell_as_host_user.sh
+docker exec -it -u 0:0 nvcr-pytorch \
+bash -lc "$(curl -fsSL ${launch_script})" \
+bash "$USER" "$(id -u)" "$(id -g)"
 
 
 docker exec -it -u 0:0 nvcr-pytorch bash -lc '
