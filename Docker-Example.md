@@ -6,7 +6,7 @@ docker run -td \
 --ipc=host \
 --network host \
 --ulimit memlock=-1 --ulimit stack=67108864 \
--v /data1:/data1 -v /data2:/data2 -v /home:/home \
+-v /data1:/mnt/data1 -v /data2:/mnt/data2 -v /home:/mnt/home \
 --name ephemeral-container \
 nvcr.io/nvidia/pytorch:24.06-py3
 
