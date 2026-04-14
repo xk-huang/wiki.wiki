@@ -6,8 +6,8 @@ docker run -td \
 --ipc=host \
 --network host \
 --ulimit memlock=-1 --ulimit stack=67108864 \
--v /data1:/data1 -v /data2:/data2 \
---name nvcr-pytorch \
+-v /data1:/data1 -v /data2:/data2 -v /home:/home \
+--name ephemeral-container \
 nvcr.io/nvidia/pytorch:24.06-py3
 
 docker exec -it nvcr-pytorch bash   
@@ -18,11 +18,15 @@ No need to remapping users: use a trick: https://github.com/xk-huang/kube_resour
 
 ```bash
 launch_script=https://raw.githubusercontent.com/xk-huang/dotfiles/refs/heads/main/scripts/open_container_shell_as_host_user.sh
-docker exec -it -u 0:0 nvcr-pytorch \
+docker exec -it -u 0:0 ephemeral-container \
 bash -lc "$(curl -fsSL ${launch_script})" \
 bash "$USER" "$(id -u)" "$(id -g)"
+```
 
+<details>
+<summary>Full commands</summary>
 
+```bash
 docker exec -it -u 0:0 nvcr-pytorch bash -lc '
 set -euo pipefail
 
@@ -137,6 +141,8 @@ exec sudo -u "$user_name" -i
 # bash -c 'SCRIPT' ARG0 ARG1 ARG2
 # bash -l, login shell, load startup files like rc
 ```
+
+</details>
 
 # Legacy
 
