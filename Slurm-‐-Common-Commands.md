@@ -1,6 +1,8 @@
 Check job queue:
 
 ```shell
+squeue -o "%.18i %.9P %.8j %.8u %.2t %.10l %.10M %.10V %.10S %.10e %.6D %.4C %.10m  %.10f %.10b %R"  -u $USER
+
 squeue -o "%.18i %.9P %.8j %.8u %.2t %.10l %.10M %.10V %.10S %.10e %.6D %.4C %.10m  %.10f %.10b %R" -t RUNNING
 
 squeue -o "%.18i %.9P %.8j %.8u %.2t %.10l %.10M %.10V %.10S %.10e %.6D %.4C %.10m  %.10f %.10b %R" -t PENDING
