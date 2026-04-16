@@ -10,7 +10,7 @@ docker run -td \
 --name ephemeral-container \
 nvcr.io/nvidia/pytorch:24.06-py3
 
-docker exec -it nvcr-pytorch bash   
+docker exec -it ephemeral-container bash   
 # nvcr.io/nvidia/pytorch:25.06-py3, last nv image for cuda 12.x
 ```
 
