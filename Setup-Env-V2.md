@@ -11,6 +11,8 @@ You can simply run this command to set it up:
 
 ```shell
 NVM_DIR=$HOME/.nvm bash -x -c "$(curl -fsSL https://raw.githubusercontent.com/xk-huang/dotfiles/main/scripts/setup_env_shell.sh)"
+
+bash -x -c "$(curl -fsSL https://raw.githubusercontent.com/xk-huang/dotfiles/main/scripts/update_bash_to_zsh.sh)"
 ```
 
 The file can be accessed here: https://github.com/xk-huang/dotfiles/blob/main/scripts/setup_env_shell.sh.
