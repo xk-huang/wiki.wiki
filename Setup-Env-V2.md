@@ -10,12 +10,31 @@ zsh + Oh-my-zsh + Tmux.
 You can simply run this command to set it up:
 
 ```shell
-NVM_DIR=$HOME/.nvm bash -x -c "$(curl -fsSL https://raw.githubusercontent.com/xk-huang/dotfiles/main/scripts/setup_env_shell.sh)"
+# Install env to $HOME
+bash -x -c "$(curl -fsSL https://raw.githubusercontent.com/xk-huang/dotfiles/main/scripts/setup_env_shell.sh)"
 
+# Switch to zsh
 bash -x -c "$(curl -fsSL https://raw.githubusercontent.com/xk-huang/dotfiles/main/scripts/update_bash_to_zsh.sh)"
 ```
 
 The file can be accessed here: https://github.com/xk-huang/dotfiles/blob/main/scripts/setup_env_shell.sh.
+
+Install env to custom env.
+
+```
+# Make sure directory exists
+SETUP_HOME=/mnt/nfs/$USER/env
+mkdir -p $SETUP_HOME
+
+# Install env to custom directory
+SETUP_HOME=/mnt/nfs/$USER/env bash -x -c "$(curl -fsSL https://raw.githubusercontent.com/xk-huang/dotfiles/main/scripts/setup_env_shell.sh)"
+
+# Resume on new machines
+SETUP_HOME=/mnt/nfs/$USER/env SKIP_TOOLS_INSTALL=1 bash -x -c "$(curl -fsSL https://raw.githubusercontent.com/xk-huang/dotfiles/main/scripts/setup_env_shell.sh)"
+
+# Switch to zsh
+SETUP_HOME=/mnt/nfs/$USER/env bash -x -c "$(curl -fsSL https://raw.githubusercontent.com/xk-huang/dotfiles/main/scripts/update_bash_to_zsh.sh)"
+```
 
 
 create a `.env` file by `touch .env`, add the following content, and change `???` variables by changing to your own ones.
