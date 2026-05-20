@@ -59,7 +59,7 @@ SKIP_TOOLS_INSTALL=1 \
 bash -x -c "$(curl -fsSL https://raw.githubusercontent.com/xk-huang/dotfiles/main/scripts/setup_env_shell.sh)"
 
 
-# Switch to zsh
+# Start zsh
 ENV_HOME=/mnt/nfs/$USER/env
 
 exec env \
