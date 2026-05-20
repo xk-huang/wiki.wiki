@@ -37,7 +37,7 @@ SETUP_HOME=/mnt/nfs/$USER/env bash -x -c "$(curl -fsSL https://raw.githubusercon
 ```
 
 <details>
-<summary>To resume env on custom path</summary>
+<summary>To resume env on custom path when shell home is different from $HOME</summary>
 
 ```
 # Resume on new machines
