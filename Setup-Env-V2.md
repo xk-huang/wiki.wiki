@@ -36,6 +36,38 @@ SETUP_HOME=/mnt/nfs/$USER/env SKIP_TOOLS_INSTALL=1 bash -x -c "$(curl -fsSL http
 SETUP_HOME=/mnt/nfs/$USER/env bash -x -c "$(curl -fsSL https://raw.githubusercontent.com/xk-huang/dotfiles/main/scripts/update_bash_to_zsh.sh)"
 ```
 
+<details>
+<summary>To resume env on custom path</summary>
+
+```
+# Resume on new machines
+ENV_HOME=/mnt/nfs/$USER/env
+
+HOME="$ENV_HOME" \
+SETUP_HOME="$ENV_HOME" \
+BOOTSTRAP_HOME="$ENV_HOME" \
+SKIP_TOOLS_INSTALL=1 \
+bash -x -c "$(curl -fsSL https://raw.githubusercontent.com/xk-huang/dotfiles/main/scripts/setup_env_shell.sh)"
+
+
+# Switch to zsh
+ENV_HOME=/mnt/nfs/$USER/env
+
+exec env \
+HOME="$ENV_HOME" \
+HOST="$(hostname)" \
+HOSTNAME="$(hostname)" \
+ZDOTDIR="$ENV_HOME" \
+XDG_CONFIG_HOME="$ENV_HOME/.config" \
+XDG_CACHE_HOME="$ENV_HOME/.cache" \
+XDG_DATA_HOME="$ENV_HOME/.local/share" \
+GITSTATUS_CACHE_DIR="$ENV_HOME/.cache/gitstatus" \
+PATH="$ENV_HOME/conda-usr/bin:$ENV_HOME/.local/bin:$ENV_HOME/local/usr/bin:$PATH" \
+"$ENV_HOME/conda-usr/bin/zsh" -i
+```
+
+</details>
+
 
 create a `.env` file by `touch .env`, add the following content, and change `???` variables by changing to your own ones.
 
