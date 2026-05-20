@@ -37,9 +37,18 @@ SETUP_HOME=/mnt/nfs/$USER/env bash -x -c "$(curl -fsSL https://raw.githubusercon
 ```
 
 <details>
-<summary>To resume env on custom path when shell home is different from $HOME</summary>
+<summary>Install and resume env on custom path when shell home is different from $HOME</summary>
 
 ```
+# Install
+ENV_HOME=/mnt/nfs/$USER/env
+
+HOME="$ENV_HOME" \
+SETUP_HOME="$ENV_HOME" \
+BOOTSTRAP_HOME="$ENV_HOME" \
+bash -x -c "$(curl -fsSL https://raw.githubusercontent.com/xk-huang/dotfiles/main/scripts/setup_env_shell.sh)"
+
+
 # Resume on new machines
 ENV_HOME=/mnt/nfs/$USER/env
 
