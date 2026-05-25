@@ -71,6 +71,7 @@ XDG_CONFIG_HOME="$ENV_HOME/.config" \
 XDG_CACHE_HOME="$ENV_HOME/.cache" \
 XDG_DATA_HOME="$ENV_HOME/.local/share" \
 GITSTATUS_CACHE_DIR="$ENV_HOME/.cache/gitstatus" \
+ZSH_TMUX_CONFIG="$ENV_HOME/.tmux.conf" \
 PATH="$ENV_HOME/conda-usr/bin:$ENV_HOME/.local/bin:$ENV_HOME/local/usr/bin:$PATH" \
 "$ENV_HOME/conda-usr/bin/zsh" -i
 ```
