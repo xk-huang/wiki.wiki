@@ -122,6 +122,31 @@ fi
 
 </details>
 
+## If `chsh` does not work
+
+Add this to `~/.bashrc`
+
+```
+# Start zsh for interactive shells, with diagnostics when it is skipped.
+if ! [ -t 1 ]; then
+  echo "Not switching to zsh: stdout is not a terminal"
+elif ! command -v zsh >/dev/null 2>&1; then
+  echo "Not switching to zsh: zsh was not found"
+elif [ -n "$ZSH_VERSION" ]; then
+  echo "Not switching to zsh: already running zsh"
+elif [ -n "$NO_ZSH" ]; then
+  echo "Not switching to zsh: NO_ZSH is set"
+else
+  exec zsh
+fi
+```
+
+Added the diagnostic auto-zsh block to ~/.bashrc.
+
+To test normal behavior, open a new terminal or run: `exec bash`
+
+To force staying in bash: `NO_ZSH=1 bash`
+
 ## Conda
 
 If you do not have conda, install mini conda by the following commands. Change `??????` to your target path:
