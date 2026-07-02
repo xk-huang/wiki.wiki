@@ -14,7 +14,9 @@ docker exec -it ephemeral-container bash
 # nvcr.io/nvidia/pytorch:25.06-py3, last nv image for cuda 12.x
 ```
 
-No need to remapping users: use a trick: https://github.com/xk-huang/kube_resource_config/blob/main/open_pod_shell_as_host_user.sh.
+No need to remapping users: use a trick: https://github.com/xk-huang/dotfiles/blob/main/scripts/open_container_shell_as_host_user.sh
+
+Ref: https://github.com/xk-huang/kube_resource_config/blob/main/open_pod_shell_as_host_user.sh.
 
 ```bash
 launch_script=https://raw.githubusercontent.com/xk-huang/dotfiles/refs/heads/main/scripts/open_container_shell_as_host_user.sh
